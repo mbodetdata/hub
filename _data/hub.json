@@ -7,8 +7,7 @@
     "company": "BMData",
     "job_description": "Consultant Data indépendant, je transforme des données inexploitées en vues claires et actionnables pour les équipes décisionnelles.",
     "tagline": "Je transforme vos données en vues claires, faciles à piloter par vos équipes.",
-    "hero": "/assets/img/portrait.webp",
-    "hero_mobile": "/assets/img/portrait-mobile.webp",
+    "photo": "/assets/img/portrait.webp",
     "photo_large": "/assets/img/Photo_profil_min_comp.webp",
     "og_image": "/assets/img/og-hub.jpg"
   },
