@@ -4,112 +4,58 @@
     "given_name": "Martial",
     "family_name": "Bodet",
     "job_title": "Consultant Data",
+    "company": "BMData",
     "job_description": "Consultant Data indépendant, je transforme des données inexploitées en vues claires et actionnables pour les équipes décisionnelles.",
-    "role": "Au service de votre entreprise",
-    "intro": "Fichiers partout et outils qui décrochent ?::Je remets tout à plat et vous accompagne jusqu'au changement de système s'il le faut.||Des données inexploitées ?::Je les transforme en vues claires et faciles à piloter par vos équipes.||Résultat ?::Vous gagnez du temps, vous y voyez net et vous décidez avec confiance.",
-    "photo": "/assets/img/Photo_profil_min_comp.webp",
-    "og_image": "/assets/img/Photo_profil_min_comp.webp",
-    "about_url": "https://bmdata.fr/a-propos/",
-    "about_label": "Qui je suis ?"
+    "tagline": "Je transforme vos données en vues claires, faciles à piloter par vos équipes.",
+    "photo": "/assets/img/photo-288.webp",
+    "photo_large": "/assets/img/Photo_profil_min_comp.webp",
+    "og_image": "/assets/img/og-hub.jpg"
   },
-  "links_section": {
-    "eyebrow": "Accès direct"
+  "socials": [
+    { "active": true, "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/martial-bodet/" },
+    { "active": true, "label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/@bmdata-pro" },
+    { "active": true, "label": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/profile.php?id=61574506032017" },
+    { "active": true, "label": "GitHub", "icon": "github", "url": "https://github.com/mbodetdata" }
+  ],
+  "contact": {
+    "phone": "+33670210928",
+    "phone_display": "06 70 21 09 28",
+    "email": "contact@bmdata.fr",
+    "booking_url": "https://outlook.office.com/book/meeting@bmdata.fr/?ismsaljsauthenabled"
+  },
+  "news": [
+    {
+      "active": false,
+      "until": "2026-12-31",
+      "category": "Événement",
+      "title": "Exemple : le titre de votre annonce",
+      "summary": "Une phrase, facultative.",
+      "url": "https://bmdata.fr/"
+    }
+  ],
+  "blog": {
+    "active": true,
+    "feed": "https://bmdata.fr/feed.xml",
+    "all_url": "https://bmdata.fr/blog/",
+    "fallback": {
+      "title": "OCR de cartes de visite avec n8n : la saisie dans le CRM en trois secondes",
+      "url": "https://bmdata.fr/blog/ocr-cartes-de-visite-n8n-zoho/",
+      "date": "2026-09-16"
+    }
   },
   "links": [
-    {
-      "active": true,
-      "label": "BMData",
-      "url": "https://bmdata.fr",
-      "icon": "bmdata",
-      "group": "site",
-      "order": 1
-    },
-    {
-      "active": true,
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/martial-bodet/",
-      "icon": "linkedin",
-      "group": "linkedin",
-      "order": 2
-    },
-    {
-      "active": true,
-      "label": "Page entreprise",
-      "url": "https://www.linkedin.com/company/bmdata/",
-      "icon": "linkedin",
-      "group": "linkedin",
-      "order": 3
-    },
-    {
-      "active": false,
-      "label": "Profil Malt",
-      "url": "https://www.malt.fr/profile/martialbodet1",
-      "icon": "globe",
-      "group": "site",
-      "order": 4
-    }
+    { "active": true, "label": "Découvrir BMData", "value": "Mes services et mes réalisations", "icon": "bmdata", "url": "https://bmdata.fr", "track": "site" },
+    { "active": true, "label": "Qui je suis", "value": "Mon parcours et ma méthode", "icon": "person", "url": "https://bmdata.fr/a-propos/", "track": "a-propos" },
+    { "active": true, "label": "BMData sur LinkedIn", "value": "La page de l’entreprise", "icon": "linkedin", "url": "https://www.linkedin.com/company/bmdata/", "track": "linkedin-bmdata" },
+    { "active": false, "label": "Profil Malt", "value": "Mes missions en freelance", "icon": "person", "url": "https://www.malt.fr/profile/martialbodet1", "track": "malt" }
   ],
-  "contacts": [
-    {
-      "label": "Prendre rendez-vous",
-      "value": "Calendrier Outlook",
-      "url": "https://outlook.office.com/book/meeting@bmdata.fr/",
-      "icon": "calendar"
-    },
-    {
-      "label": "contact@bmdata.fr",
-      "value": "contact@bmdata.fr",
-      "url": "mailto:contact@bmdata.fr",
-      "icon": "mail"
-    },
-    {
-      "label": "06 70 21 09 28",
-      "value": "+33 6 70 21 09 28",
-      "url": "tel:+33670210928",
-      "icon": "phone"
-    }
-  ],
-  "featured_section": {
-    "eyebrow": "À la une",
-    "title": "Temps forts du moment",
-    "subtitle": "Découvrez les prochains rendez-vous, ateliers ou contenus signature.",
-    "cta_label": "Voir tout le calendrier",
-    "cta_url": "https://bmdata.fr/agenda"
+  "reviews": {
+    "active": true,
+    "endpoint": "https://n8n.bmdata.fr/webhook/avis-google",
+    "read_url": "https://search.google.com/local/reviews?placeid=ChIJZzcDHQmbQgARwtqw8ZCfo9Q",
+    "write_url": "https://g.page/r/CcLasPGQn6PUEBM/review"
   },
-  "featured": [
-{
-  "active": true,
-  "category": "Article",
-  "title": "Migration Talend vers Talaxie : le guide complet",
-  "summary": "Pourquoi Talaxie est devenu l'alternative incontournable à Talend Open Studio et comment migrer vos projets en 8 étapes simples.",
-  "date": "07 oct. 2025",
-  "location": "bmdata.fr",
-  "date_sort": "2025-10-07T08:00:00+01:00",
-  "cta_label": "Lire l’article",
-  "cta_url": "https://bmdata.fr/blog/migration-talend-vers-talaxie/"
-}
-,
-    {
-      "active": false,
-      "category": "Atelier clients",
-      "title": "Audit express de vos dashboards",
-      "summary": "30 minutes pour passer votre stack BI au crible et repartir avec un plan d'action.",
-      "date": "Sessions du 2 au 6 déc.",
-      "location": "Visio 1:1",
-      "date_sort": "2025-12-02T09:00:00+01:00",
-      "cta_label": "Je réserve un créneau",
-      "cta_url": "https://example.com/audit-dashboard"
-    },
-    {
-      "active": false,
-      "category": "Conférence",
-      "title": "Salon Tech4Business – table ronde",
-      "summary": "Je partage mon retour d'expérience sur la gouvernance de la donnée et l'alignement IT/terrain.",
-      "date": "Samedi 11 janvier · 15h45",
-      "location": "Bordeaux",
-      "date_sort": "2026-01-11T15:45:00+01:00",
-      "cta_label": "Être averti",
-      "cta_url": "https://example.com/tech4business"
-    }
-  ]
+  "analytics": {
+    "goatcounter": "https://bmdata.goatcounter.com/count"
+  }
 }
