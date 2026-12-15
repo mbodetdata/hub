@@ -11,22 +11,23 @@ permalink: /
 <button class="share" type="button" data-share aria-label="Partager cette page">{% include icon.html name='share' %}</button>
 
 <header class="me">
-  <div class="pic">
-    <svg viewBox="0 0 118 118" aria-hidden="true"><defs><linearGradient id="br" x1="0" y1="0" x2="118" y2="118" gradientUnits="userSpaceOnUse"><stop stop-color="#8b98ff"/><stop offset="1" stop-color="#2bd48f"/></linearGradient></defs><circle cx="59" cy="59" r="52"/><path d="M3 30V8a5 5 0 0 1 5-5h22M88 3h22a5 5 0 0 1 5 5v22M115 88v22a5 5 0 0 1-5 5H88M30 115H8a5 5 0 0 1-5-5V88"/></svg>
-    <img src="{{ p.photo | relative_url }}" alt="Portrait de {{ p.title }}" width="96" height="96" fetchpriority="high">
-  </div>
+  <picture>
+    <source media="(min-width:900px)" srcset="{{ p.hero | relative_url }}" width="1000" height="1180">
+    <img src="{{ p.hero_mobile | relative_url }}" alt="Portrait de {{ p.title }}" width="1040" height="940" fetchpriority="high">
+  </picture>
   <h1>{{ p.title }}</h1>
   <p class="job">{{ p.job_title }} · {{ p.company }}</p>
-  <p class="tag">{{ p.tagline }}</p>
 </header>
+
+<div class="body">
 
 <nav class="net" aria-label="Mes réseaux">
   {%- for s in hub.socials -%}{%- if s.active %}
-  <a href="{{ s.url }}" target="_blank" rel="noopener me" data-track="{{ s.icon }}"><span class="{{ s.icon }}">{% include icon.html name=s.icon %}</span>{{ s.label }}</a>
+  <a href="{{ s.url }}" target="_blank" rel="noopener me" data-track="{{ s.icon }}" aria-label="{{ s.label }}">{% include icon.html name=s.icon %}</a>
   {%- endif -%}{%- endfor %}
 </nav>
 
-<a class="cta" href="{{ '/assets/contact.vcf' | relative_url }}" type="text/vcard" data-track="contact">{% include icon.html name='contact' %}Enregistrer mon contact</a>
+<a class="cta" href="{{ '/assets/contact.vcf' | relative_url }}" type="text/vcard" data-track="contact">Enregistrer mon contact</a>
 
 <div class="quick">
   <a href="tel:{{ c.phone }}" data-track="appel" aria-label="Appeler le {{ c.phone_display }}">{% include icon.html name='phone' %}Appeler</a>
@@ -36,21 +37,21 @@ permalink: /
 
 <section class="news" aria-label="Nouveautés">
   {%- for n in hub.news -%}{%- if n.active -%}{%- assign until = n.until | default: '9999-12-31' -%}{%- if until >= today %}
-  <a class="new" href="{{ n.url }}" target="_blank" rel="noopener" data-until="{{ until }}" data-track="nouveaute"><small>{{ n.category }}</small>{% include icon.html name='out' %}<b>{{ n.title }}</b>{% if n.summary %}<p>{{ n.summary }}</p>{% endif %}</a>
+  <a class="row" href="{{ n.url }}" target="_blank" rel="noopener" data-until="{{ until }}" data-track="nouveaute"><span><small>{{ n.category }}</small><b>{{ n.title }}</b>{% if n.summary %}<p>{{ n.summary }}</p>{% endif %}</span>{% include icon.html name='out' %}</a>
   {%- endif -%}{%- endif -%}{%- endfor -%}
   {%- if hub.blog.active %}
-  <a class="new" href="{{ hub.blog.fallback.url }}" target="_blank" rel="noopener" data-feed="{{ hub.blog.feed }}" data-date="{{ hub.blog.fallback.date }}" data-track="article"><small>Dernier article</small>{% include icon.html name='out' %}<b>{{ hub.blog.fallback.title }}</b></a>
+  <a class="row" href="{{ hub.blog.fallback.url }}" target="_blank" rel="noopener" data-feed="{{ hub.blog.feed }}" data-date="{{ hub.blog.fallback.date }}" data-track="article"><span><small>Dernier article</small><b>{{ hub.blog.fallback.title }}</b></span>{% include icon.html name='out' %}</a>
   {%- endif %}
 </section>
 
 <nav class="links" aria-label="En savoir plus">
   {%- for l in hub.links -%}{%- if l.active %}
-  <a class="link" href="{{ l.url }}" target="_blank" rel="noopener" data-track="{{ l.track }}"><span class="ic {{ l.icon }}">{% include icon.html name=l.icon %}</span><span><b>{{ l.label }}</b><small>{{ l.value }}</small></span>{% include icon.html name='out' %}</a>
+  <a class="row" href="{{ l.url }}" target="_blank" rel="noopener" data-track="{{ l.track }}"><span><b>{{ l.label }}</b><small>{{ l.value }}</small></span>{% include icon.html name='out' %}</a>
   {%- endif -%}{%- endfor %}
 </nav>
 {% if hub.reviews.active %}
 <section class="rev" aria-labelledby="rev-t" data-reviews="{{ hub.reviews.endpoint }}">
-  <header>{% include icon.html name='google' %}<div><h2 id="rev-t">Avis Google</h2><p class="sum">Votre retour compte, merci !</p></div></header>
+  <header><h2 id="rev-t">Avis Google</h2><p class="sum"></p></header>
   <ul class="quotes" tabindex="0" aria-label="Avis de clients" hidden></ul>
   <div class="two">
     <a href="{{ hub.reviews.read_url }}" target="_blank" rel="noopener" data-track="avis-lire">Lire les avis</a>
@@ -63,3 +64,4 @@ permalink: /
   <a href="https://bmdata.fr/politique-de-confidentialite/">Confidentialité</a>
   <p>© {{ site.time | date: '%Y' }} {{ p.company }}</p>
 </footer>
+</div>
